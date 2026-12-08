@@ -1,5 +1,5 @@
 # Titan.DS Screensaver
-🚀 Version 2026.12.02 • [**Releases**](../../releases)
+🚀 Version 2026.12.02 • [**Download for Windows**](https://github.com/meWho3000/Titan.DS-Screensaver/releases/download/win-2026.12.02/TitanDS-v2026.12.02-win-x64.zip)
 > A standalone offline Windows 10/11 screensaver based on my interactive [Titan.DS website](https://www.mewho.com/titan), with customizable settings and multi-monitor support. 
 <p align="center">
   <img src="preview.jpg" alt="Titan.DS Screensaver" width="640">
@@ -47,10 +47,9 @@ Because this is a small solo project, the `.scr` executable is NOT code-signed. 
 
 Unsigned `.scr` screensaver executables with embedded compressed assets can occasionally trigger **1–2 generic heuristic false positives** from minor antivirus engines on VirusTotal (due to `.scr` being a sensitive Windows extension). Major engines (Microsoft Defender, Malwarebytes, Bitdefender, Kaspersky, ESET, etc.) detect it as clean. Requests have been submitted to those engine vendors to get the flags cleared up.
 
-You can verify the integrity of your download using SHA-256:
-
-- **File:** `TitanDS.scr`
-- **SHA-256:** `069c97021fed022c1facf2e0a98207afe0475e0d2630f6d24587c67bad44e94c`
+You can verify the integrity of the downloaded files using SHA-256:
+- **Zip archive:** `a0f8643e3eba6143570a59d82490c8d03fc303a1cb3c06c3558da2dd703b50c2`
+- **TitanDS.scr:** `069c97021fed022c1facf2e0a98207afe0475e0d2630f6d24587c67bad44e94c`
 - **VirusTotal Scan:** [View Scan Report](https://www.virustotal.com/gui/file/069c97021fed022c1facf2e0a98207afe0475e0d2630f6d24587c67bad44e94c?nocache=1)
 - *To check the SHA-256 hash on Windows, run this in PowerShell:*<br>
 `Get-FileHash .\TitanDS.scr -Algorithm SHA256`
